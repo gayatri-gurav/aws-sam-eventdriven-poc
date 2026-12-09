@@ -10,3 +10,10 @@ cloudformation_execution_role = "arn:aws:iam::551484623595:role/aws-sam-cli-mana
 artifacts_bucket = "aws-sam-cli-managed-dev-pipeline-r-artifactsbucket-ycadi5u2bkl5"
 image_repository = ""
 region = "us-east-1"
+
+[prod.pipeline_bootstrap.parameters]
+pipeline_execution_role = "arn:aws:iam::551484623595:role/aws-sam-cli-managed-prod-pipe-PipelineExecutionRole-ztPo4vuQxjQa"
+cloudformation_execution_role = "arn:aws:iam::551484623595:role/aws-sam-cli-managed-prod--CloudFormationExecutionRo-OWnTuLZnJykd"
+artifacts_bucket = "aws-sam-cli-managed-prod-pipeline--artifactsbucket-umu6bhmsnr42"
+image_repository = ""
+region = "us-east-1"

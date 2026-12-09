@@ -23,9 +23,9 @@ env:
   # TESTING_IMAGE_REPOSITORY = '0123456789.dkr.ecr.region.amazonaws.com/repository-name'
   TESTING_REGION: us-east-1
   PROD_STACK_NAME: stock-poc-stack-prod
-  PROD_PIPELINE_EXECUTION_ROLE: arn:aws:iam::551484623595:role/placeholder-prod-pipeline-role
-  PROD_CLOUDFORMATION_EXECUTION_ROLE: arn:aws:iam::551484623595:role/placeholder-prod-cfn-role
-  PROD_ARTIFACTS_BUCKET: placeholder-prod-artifacts-551484623595-us-east-1
+  PROD_PIPELINE_EXECUTION_ROLE: arn:aws:iam::551484623595:role/aws-sam-cli-managed-prod-pipe-PipelineExecutionRole-ztPo4vuQxjQa
+  PROD_CLOUDFORMATION_EXECUTION_ROLE: arn:aws:iam::551484623595:role/aws-sam-cli-managed-prod--CloudFormationExecutionRo-OWnTuLZnJykd
+  PROD_ARTIFACTS_BUCKET: aws-sam-cli-managed-prod-pipeline--artifactsbucket-umu6bhmsnr42
   # If there are functions with "Image" PackageType in your template,
   # uncomment the line below and add "--image-repository ${PROD_IMAGE_REPOSITORY}" to
   # prod "sam package" and "sam deploy" commands.
